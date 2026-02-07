@@ -7,6 +7,8 @@ from ai_handler import get_ai_response, format_image_message
 from news_agent import get_medical_news, is_news_query
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__, 
